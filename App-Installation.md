@@ -20,8 +20,6 @@ To setup the web application please follow these steps:
 
 8. In the browser navigate to localhost:3000
 
-Congratulations you've made it!!
-
-These steps should result in a simple display of the text Hello World at the location http://localhost:3000/
+These steps should display a login page.
 
 
